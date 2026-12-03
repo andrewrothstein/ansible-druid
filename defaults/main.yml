@@ -5,6 +5,12 @@ druid_ver: 39.0.0
 # closer.lua redirects to the dlcdn.apache.org CDN for current releases and to
 # archive.apache.org (heavily rate limited) for superseded ones
 druid_mirror: https://www.apache.org/dyn/closer.lua?action=download&filename=
+# Druid 39 bin/verify-java accepts only Java 25
+druid_temurin_ver:
+  major: 25
+  minor: 0
+  patch: '5'
+  b: '8'
 
 druid_install_parent_dir: /usr/local
 druid_checksums:
