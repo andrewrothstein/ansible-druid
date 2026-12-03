@@ -1,8 +1,16 @@
 ---
 # defaults file for druid
-druid_ver: 32.0.0
+druid_ver: 39.0.0
 
-druid_mirror: https://archive.apache.org/dist
+# closer.lua redirects to the dlcdn.apache.org CDN for current releases and to
+# archive.apache.org (heavily rate limited) for superseded ones
+druid_mirror: https://www.apache.org/dyn/closer.lua?action=download&filename=
+# Druid 39 bin/verify-java accepts only Java 25
+druid_temurin_ver:
+  major: 25
+  minor: 0
+  patch: '5'
+  b: '8'
 
 druid_install_parent_dir: /usr/local
 druid_checksums:
@@ -24,3 +32,21 @@ druid_checksums:
   '31.0.1': sha512:df7aee79f2ab490367e0bac209e269bcbaa3df39471605bb1f53e5ba5227277d21b6c6566ddfb3b0b253f145975960612f3c8e72e93d286a0d5549258bc384ac
   # https://www.apache.org/dist/druid/32.0.0/apache-druid-32.0.0-bin.tar.gz.sha512
   '32.0.0': sha512:171f80facaefaaa6c0e91f972d486582894b882e7e0c2c742b0621eea197e52177243d0a358144961cba93f5363565b559c3d908bc7e285652ca620d7ebef916
+  # https://downloads.apache.org/druid/32.0.1/apache-druid-32.0.1-bin.tar.gz.sha512
+  '32.0.1': sha512:c19548603f6a237407f847c2d6ee9a5af95198bd1e7bcedcb65ce05344ddfedf73bb9baae054617ab4bfe712efa2fabb9747a2afd1846fe24acb51e620061cd7
+  # https://downloads.apache.org/druid/33.0.0/apache-druid-33.0.0-bin.tar.gz.sha512
+  '33.0.0': sha512:353d72186d898c8c63c276bbcb77f5ce4a96212c8a540a0040ffd663064a4e2ae381099981e1e218907907168077fe536dc0441045e1bac1ba5ef46db9856875
+  # https://downloads.apache.org/druid/34.0.0/apache-druid-34.0.0-bin.tar.gz.sha512
+  '34.0.0': sha512:8a546ac0c5d477ba09192ee5935349bef24413ea7cd896f15c0f8ea42bae25aae1ec8ccec786baed276a38e4cb140416870ed698ab01856d94c98a8e2bf1f4b1
+  # https://downloads.apache.org/druid/35.0.0/apache-druid-35.0.0-bin.tar.gz.sha512
+  '35.0.0': sha512:28d9efef40d3e9e4328694bbb9fb449f19470b77c859d3cf83a0e475b6bd5f0dd0e8c9fe596e0801cf9105f2daf424ed3f136b9209d70a434bc6b43dc4d441cf
+  # https://downloads.apache.org/druid/35.0.1/apache-druid-35.0.1-bin.tar.gz.sha512
+  '35.0.1': sha512:ebb6d22ded755ab6e39f367cfcccf6eea59d31da80838afbf4b88aef99cbd7efd9ffecc1ab8bd9054583c019d94d660bd638dc057c3ba223260842582cc2d2f9
+  # https://downloads.apache.org/druid/36.0.0/apache-druid-36.0.0-bin.tar.gz.sha512
+  '36.0.0': sha512:f83b4e2f56e434a01553db3e9e8709cf0f962297f786ca6034106a9fc18689fa70b5f2ea7bd6b46d54f637e81c648f6528ded6e94cb91b21ea3823c18a64b140
+  # https://downloads.apache.org/druid/37.0.0/apache-druid-37.0.0-bin.tar.gz.sha512
+  '37.0.0': sha512:ba2f23755676a057df93e6ceb5cc9d158d1b0c8f693a9b189d7048c57aea161773b039076bfeb5d2eb1bc1cd318d8f80a5030bcb6ab7deaf30ba8b019cfb57be
+  # https://downloads.apache.org/druid/38.0.0/apache-druid-38.0.0-bin.tar.gz.sha512
+  '38.0.0': sha512:aafbc2696d97ddc7f760a6a10b367fa0228a28642b11e1db6eed541eb3a5f5bbcd874144ffafa0dd8e1135dbdec39372c9072025e5e3fb76b88e48088cab47a0
+  # https://downloads.apache.org/druid/39.0.0/apache-druid-39.0.0-bin.tar.gz.sha512
+  '39.0.0': sha512:5daf253da1fa1a5a1d6ccb43d352a02dce33d2bf1e014f9f738b65e3419a9c4b292c26c6983c107a51cd6e1c386d0f80e363b244ab2b3515d237fc9b25e64269
