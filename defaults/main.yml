@@ -2,9 +2,9 @@
 # defaults file for druid
 druid_ver: 39.0.0
 
-# closer.lua redirects to the dlcdn.apache.org CDN for current releases and to
-# archive.apache.org (heavily rate limited) for superseded ones
-druid_mirror: https://www.apache.org/dyn/closer.lua?action=download&filename=
+# The CDN only carries current releases. For an older version, override this with
+# https://archive.apache.org/dist or a mirror you trust.
+druid_mirror: https://dlcdn.apache.org
 # Druid 39 bin/verify-java accepts only Java 25
 druid_temurin_ver:
   major: 25
